@@ -1,0 +1,34 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "show-time-of-selection",
+    "name": "Transport: Show Time of Selection & Loop",
+    "area": "Transport",
+    "version": "0.1.0",
+    "author": "Ctrl+Freak",
+    "homepage": "https://ctrlfreak.me",
+    "description": "Shows real tempo-mapped duration of Time Selection or Loop Region on Stop, and elapsed time from Loop start on Play, directly in the transport display.",
+    "tags": ["transport", "time", "selection", "loop", "duration", "tempo"],
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.10",
+    "platform": "macos",
+    "architecture": "universal"
+  },
+  "resources": {
+    "readme": {
+      "kind": "file",
+      "path": "README.md",
+      "media_type": "text/markdown"
+    }
+  },
+  "registrations": [
+    {
+      "id": "preferences",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    }
+  ]
+}

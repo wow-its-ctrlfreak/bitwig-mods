@@ -1,0 +1,5 @@
+{
+  "kit": true,
+  "release": 21,
+  "classpath_mods": ["action-menu-composition-framework@0.9.0-dev.4"]
+}

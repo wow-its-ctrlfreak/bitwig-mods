@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "painter",
+    "name": "Painter",
+    "area": "Editing",
+    "version": "0.1.0",
+    "author": "Ctrl+Freak",
+    "homepage": "https://ctrlfreak.me",
+    "description": "Adds a cycling colour stack, palette import from images or text files, shortcuts, brightness and hue controls, and a HEX field for selected tracks or clips.",
+    "tags": ["color", "colour", "palette", "hex", "hue", "brightness", "tracks", "clips"],
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.10",
+    "platform": "macos",
+    "architecture": "universal"
+  },
+  "requires": [
+    {"id": "action-menu-composition-framework", "min_version": "0.9.0-dev.4"},
+    {"id": "preferences-composition-framework", "min_version": "1.0.0"},
+    {"id": "inspector-composition-framework", "min_version": "0.3.0-dev.2"}
+  ],
+  "resources": {
+    "readme": {"kind": "file", "path": "README.md", "media_type": "text/markdown"}
+  },
+  "registrations": [
+    {"id": "actions", "consumer": "action-menu-composition-framework", "descriptor": "actions.properties", "jar": "helper.jar"},
+    {"id": "preferences", "consumer": "preferences-composition-framework", "descriptor": "preferences.properties", "jar": "helper.jar"},
+    {"id": "inspector", "consumer": "inspector-composition-framework", "descriptor": "inspector.properties", "jar": "helper.jar"}
+  ]
+}

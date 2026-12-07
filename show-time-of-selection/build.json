@@ -1,0 +1,7 @@
+{
+  "kit": true,
+  "release": 21,
+  "classpath_mods": [
+    "preferences-composition-framework"
+  ]
+}
